@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=quay.io/jupyter/scipy-notebook
+ARG BASE_IMAGE=quay.io/jupyter/pytorch-notebook:cuda12-latest
 FROM $BASE_IMAGE
 
 # Install from the requirements.txt file

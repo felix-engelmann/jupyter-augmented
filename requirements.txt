@@ -5,7 +5,6 @@ ipympl
 nb_conda_kernels
 plotly
 flash-attn
-pytorch
 accelerate
 transformers
 torchvision
